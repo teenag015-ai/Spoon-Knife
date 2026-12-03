@@ -12,3 +12,14 @@ For some more information on how to fork a repository, [check out our guide, "Fo
 
 I am learning Git and GitHub practically.
 
+## What I Practised
+- Forking and cloning repositories
+- Creating and managing branches
+- Committing and pushing changes
+- Resolving merge conflicts
+- Creating Pull Requests
+- Working with Git tags
+
+## Purpose
+
+ this repository is used for learning Git and GitHub through practical exercises.
